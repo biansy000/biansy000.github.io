@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Siyuan Bian</title>
+  <meta name="description" content="Siyuan Bian — researcher in computer vision, computer graphics, and digital humans." />
+  <meta name="author" content="Siyuan Bian" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Siyuan Bian" />
+  <meta property="og:description" content="Researcher in computer vision, computer graphics, and digital humans." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/profile.jpg" />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧍</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav container">
+      <a class="nav-brand" href="#top">Siyuan Bian</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17a5 5 0 100-10 5 5 0 000 10zm0 2a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zm0-18a1 1 0 011 1v1a1 1 0 11-2 0V2a1 1 0 011-1zm9 10a1 1 0 010 2h-1a1 1 0 110-2h1zM4 12a1 1 0 01-1 1H2a1 1 0 110-2h1a1 1 0 011 1zm14.95 6.36a1 1 0 01-1.41 1.41l-.71-.7a1 1 0 011.41-1.42l.71.71zM6.17 5.76a1 1 0 01-1.41 1.41l-.71-.7A1 1 0 015.46 5.05l.71.71zm12.02-.71a1 1 0 010 1.42l-.71.7a1 1 0 11-1.41-1.41l.71-.71a1 1 0 011.41 0zM7.58 17.83a1 1 0 010 1.41l-.71.71a1 1 0 11-1.41-1.41l.71-.71a1 1 0 011.41 0z"/></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.64 13a1 1 0 00-1.05-.14 8 8 0 01-9.45-9.45 1 1 0 00-1.19-1.19A10 10 0 1022 14.05a1 1 0 00-.36-1.05z"/></svg>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="wip-banner container" role="status">
+      <span class="wip-dot" aria-hidden="true"></span>
+      🚧 This website is still a work in progress — content and details are being updated.
+    </div>
+
+    <!-- ABOUT / HERO -->
+    <section class="hero container" id="about">
+      <div class="hero-photo">
+        <img src="assets/profile.jpg" alt="Portrait of Siyuan Bian" width="200" height="200" />
+      </div>
+      <div class="hero-text">
+        <h1>Siyuan Bian</h1>
+        <p class="hero-role">PhD Student · Computer Vision &amp; Computer Graphics</p>
+        <p class="hero-affil">University of Michigan · Advised by Prof. <a href="https://www.cs.toronto.edu/~jungao/" target="_blank" rel="noopener">Jun Gao</a> · Currently interning at NVIDIA</p>
+
+        <p class="hero-bio">
+          I am a PhD student at the <strong>University of Michigan</strong>, advised by Prof.
+          <a href="https://www.cs.toronto.edu/~jungao/" target="_blank" rel="noopener">Jun Gao</a>,
+          and I am currently interning at <strong>NVIDIA</strong>.
+          I work at the intersection of <strong>computer vision</strong>, <strong>computer graphics</strong>,
+          and <strong>digital humans</strong> — building models that recover, generate, and edit
+          3D humans and their clothing from images and language, spanning 3D human pose &amp; shape
+          estimation, garment modeling, and generative approaches that bring large language models into
+          the loop.
+        </p>
+        <p class="hero-bio">
+          My work includes <a href="#chatgarment">ChatGarment</a> (garment estimation, generation, and
+          editing via LLMs), the <a href="#hybrik">HybrIK</a> family of analytical-neural inverse
+          kinematics methods, and <a href="#niki">NIKI</a> for occlusion-robust human mesh recovery.
+        </p>
+
+        <div class="social">
+          <a class="social-link js-email" href="#" data-user="siyuanb" data-domain="umich.edu" title="Email">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5a2 2 0 012-2h16a2 2 0 012 2v14a2 2 0 01-2 2H4a2 2 0 01-2-2V5zm2 .4v.4l8 5 8-5V5.4l-8 5-8-5zm16 2.55l-8 5-8-5V19h16V7.95z"/></svg>
+            <span>Email</span>
+          </a>
+          <a class="social-link" href="https://scholar.google.com/citations?user=2qsqnJEAAAAJ&hl=en" target="_blank" rel="noopener" title="Google Scholar">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L1 9l11 7 9-5.73V17h2V9L12 2zM5 14.18v3.32C5 19.43 8.13 21 12 21s7-1.57 7-3.5v-3.32l-7 4.46-7-4.46z"/></svg>
+            <span>Scholar</span>
+          </a>
+          <a class="social-link" href="https://github.com/biansy000" target="_blank" rel="noopener" title="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.46-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.28 2.75 1.05a9.36 9.36 0 015 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.4.2 2.44.1 2.7.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.95.68 1.92 0 1.39-.01 2.51-.01 2.85 0 .27.18.6.69.49A10.26 10.26 0 0022 12.25C22 6.58 17.52 2 12 2z"/></svg>
+            <span>GitHub</span>
+          </a>
+          <a class="social-link" href="https://arxiv.org/a/bian_s_1" target="_blank" rel="noopener" title="arXiv">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v2H3V4zm0 5h18v2H3V9zm0 5h12v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+            <span>arXiv</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWS -->
+    <section class="container section" id="news">
+      <h2 class="section-title">News</h2>
+      <ul class="news-list">
+        <li><span class="news-date">2025</span><span class="news-body"><strong>ChatGarment</strong> accepted at <em>CVPR 2025</em> — garment estimation, generation &amp; editing with LLMs.</span></li>
+        <li><span class="news-date">2025</span><span class="news-body"><strong>HybrIK-X</strong> published in <em>IEEE TPAMI</em> — whole-body mesh recovery.</span></li>
+        <li><span class="news-date">2024</span><span class="news-body"><strong>ShapeBoost</strong> accepted at <em>AAAI 2024</em> — part-based human shape estimation.</span></li>
+        <li><span class="news-date">2023</span><span class="news-body"><strong>NIKI</strong> accepted at <em>CVPR 2023</em> — occlusion-robust human pose &amp; shape estimation.</span></li>
+        <li><span class="news-date">2022</span><span class="news-body"><strong>D&amp;D</strong> accepted as an <em>Oral</em> at <em>ECCV 2022</em>.</span></li>
+      </ul>
+    </section>
+
+    <!-- PUBLICATIONS -->
+    <section class="container section" id="publications">
+      <h2 class="section-title">Publications</h2>
+      <p class="section-note"><span class="star">*</span> denotes equal contribution. See <a href="https://scholar.google.com/citations?user=2qsqnJEAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a> for the full list.</p>
+
+      <div class="pubs">
+
+        <!-- ChatGarment -->
+        <article class="pub" id="chatgarment">
+          <a class="pub-thumb" href="https://chatgarment.github.io/" target="_blank" rel="noopener">
+            <img src="assets/pubs/chatgarment.jpg" alt="ChatGarment teaser" loading="lazy" />
+          </a>
+          <div class="pub-info">
+            <span class="pub-venue">CVPR 2025</span>
+            <h3 class="pub-title">ChatGarment: Garment Estimation, Generation and Editing via Large Language Models</h3>
+            <p class="pub-authors"><strong>Siyuan Bian</strong>, Chenghao Xu, Yuliang Xiu, Artur Grigorev, Zhen Liu, Cewu Lu, Michael J. Black, Yao Feng</p>
+            <p class="pub-desc">A large vision-language model that estimates, generates, and edits sewing-pattern garments directly from images or text instructions.</p>
+            <div class="pub-links">
+              <a href="https://arxiv.org/abs/2412.17811" target="_blank" rel="noopener">Paper</a>
+              <a href="https://chatgarment.github.io/" target="_blank" rel="noopener">Project</a>
+              <a href="https://github.com/biansy000/ChatGarment" target="_blank" rel="noopener">Code</a>
+              <a href="https://www.youtube.com/watch?v=-Fj4mN3jeNo" target="_blank" rel="noopener">Video</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- HybrIK-X -->
+        <article class="pub" id="hybrikx">
+          <a class="pub-thumb" href="https://jeffli.site/HybrIK-X/" target="_blank" rel="noopener">
+            <img src="assets/pubs/hybrikx.jpg" alt="HybrIK-X teaser" loading="lazy" />
+          </a>
+          <div class="pub-info">
+            <span class="pub-venue">IEEE TPAMI 2025</span>
+            <h3 class="pub-title">HybrIK-X: Hybrid Analytical-Neural Inverse Kinematics for Whole-body Mesh Recovery</h3>
+            <p class="pub-authors">Jiefeng Li, <strong>Siyuan Bian</strong>, Chao Xu, Zhicun Chen, Lixin Yang, Cewu Lu</p>
+            <p class="pub-desc">Expressive whole-body mesh recovery with articulated hands and face, extending HybrIK's twist-and-swing inverse kinematics.</p>
+            <div class="pub-links">
+              <a href="https://arxiv.org/abs/2304.05690" target="_blank" rel="noopener">Paper</a>
+              <a href="https://jeffli.site/HybrIK-X/" target="_blank" rel="noopener">Project</a>
+              <a href="https://github.com/jeffffffli/HybrIK" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- NIKI -->
+        <article class="pub" id="niki">
+          <a class="pub-thumb" href="https://github.com/jeffffffli/NIKI" target="_blank" rel="noopener">
+            <img src="assets/pubs/niki_compare.jpg" alt="NIKI teaser" loading="lazy" />
+          </a>
+          <div class="pub-info">
+            <span class="pub-venue">CVPR 2023</span>
+            <h3 class="pub-title">NIKI: Neural Inverse Kinematics with Invertible Neural Networks for 3D Human Pose and Shape Estimation</h3>
+            <p class="pub-authors">Jiefeng Li<span class="star">*</span>, <strong>Siyuan Bian<span class="star">*</span></strong>, Qian Liu, Jiasheng Tang, Fan Wang, Cewu Lu</p>
+            <p class="pub-desc">Invertible networks that model bi-directional errors for occlusion-robust, pixel-aligned human mesh recovery.</p>
+            <div class="pub-links">
+              <a href="https://arxiv.org/abs/2305.08590" target="_blank" rel="noopener">Paper</a>
+              <a href="https://github.com/jeffffffli/NIKI" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ShapeBoost -->
+        <article class="pub" id="shapeboost">
+          <a class="pub-thumb" href="https://github.com/biansy000/ShapeBoost" target="_blank" rel="noopener">
+            <img src="assets/pubs/shapeboost.jpg" alt="ShapeBoost teaser" loading="lazy" />
+          </a>
+          <div class="pub-info">
+            <span class="pub-venue">AAAI 2024</span>
+            <h3 class="pub-title">ShapeBoost: Boosting Human Shape Estimation with Part-Based Parameterization and Clothing-Preserving Augmentation</h3>
+            <p class="pub-authors"><strong>Siyuan Bian</strong>, Jiefeng Li, Jiasheng Tang, Cewu Lu</p>
+            <p class="pub-desc">A part-based shape parameterization and clothing-preserving augmentation for accurate, pixel-aligned body shape recovery.</p>
+            <div class="pub-links">
+              <a href="https://arxiv.org/abs/2403.01345" target="_blank" rel="noopener">Paper</a>
+              <a href="https://github.com/biansy000/ShapeBoost" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- D&D -->
+        <article class="pub" id="dnd">
+          <a class="pub-thumb" href="https://jeffli.site/DnD/" target="_blank" rel="noopener">
+            <img src="assets/pubs/dnd.jpg" alt="D&amp;D teaser" loading="lazy" />
+          </a>
+          <div class="pub-info">
+            <span class="pub-venue">ECCV 2022 <span class="badge">Oral</span></span>
+            <h3 class="pub-title">D&amp;D: Learning Human Dynamics from Dynamic Camera</h3>
+            <p class="pub-authors">Jiefeng Li, <strong>Siyuan Bian</strong>, Chao Xu, Gang Liu, Gang Yu, Cewu Lu</p>
+            <p class="pub-desc">Physics-based 3D human motion reconstruction from in-the-wild video captured by a moving camera.</p>
+            <div class="pub-links">
+              <a href="https://arxiv.org/abs/2209.08790" target="_blank" rel="noopener">Paper</a>
+              <a href="https://jeffli.site/DnD/" target="_blank" rel="noopener">Project</a>
+              <a href="https://github.com/jeffffffli/DnD" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- HybrIK -->
+        <article class="pub" id="hybrik">
+          <a class="pub-thumb" href="https://jeffli.site/HybrIK/" target="_blank" rel="noopener">
+            <img src="assets/pubs/hybrik.jpg" alt="HybrIK teaser" loading="lazy" />
+          </a>
+          <div class="pub-info">
+            <span class="pub-venue">CVPR 2021</span>
+            <h3 class="pub-title">HybrIK: A Hybrid Analytical-Neural Inverse Kinematics Solution for 3D Human Pose and Shape Estimation</h3>
+            <p class="pub-authors">Jiefeng Li, Chao Xu, Zhicun Chen, <strong>Siyuan Bian</strong>, Lixin Yang, Cewu Lu</p>
+            <p class="pub-desc">A hybrid inverse-kinematics method that converts accurate 3D keypoints into parametric body meshes via twist-and-swing decomposition.</p>
+            <div class="pub-links">
+              <a href="https://arxiv.org/abs/2011.14672" target="_blank" rel="noopener">Paper</a>
+              <a href="https://jeffli.site/HybrIK/" target="_blank" rel="noopener">Project</a>
+              <a href="https://github.com/jeffffffli/HybrIK" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- RLE -->
+        <article class="pub" id="rle">
+          <a class="pub-thumb" href="https://github.com/Jeff-sjtu/res-loglikelihood-regression" target="_blank" rel="noopener">
+            <img src="assets/pubs/rle.jpg" alt="Residual Log-likelihood Estimation teaser" loading="lazy" />
+          </a>
+          <div class="pub-info">
+            <span class="pub-venue">ICCV 2021 <span class="badge">Oral</span></span>
+            <h3 class="pub-title">Human Pose Regression with Residual Log-likelihood Estimation</h3>
+            <p class="pub-authors">Jiefeng Li, <strong>Siyuan Bian</strong>, Ailing Zeng, Can Wang, Bo Pang, Wentao Liu, Cewu Lu</p>
+            <p class="pub-desc">A normalizing-flow regression paradigm (RLE) that makes direct pose regression rival heatmap methods, with no test-time overhead.</p>
+            <div class="pub-links">
+              <a href="https://arxiv.org/abs/2107.11291" target="_blank" rel="noopener">Paper</a>
+              <a href="https://github.com/Jeff-sjtu/res-loglikelihood-regression" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <details class="more-pubs">
+        <summary>More publications</summary>
+        <ul class="pub-list">
+          <li>
+            <span class="pl-venue">arXiv 2025</span>
+            <span class="pl-title">MetaGen: A DSL, Database, and Benchmark for VLM-Assisted Metamaterial Generation</span>
+            <span class="pl-authors">Liane Makatura, Bob Jones, <strong>Siyuan Bian</strong>, Wojciech Matusik</span>
+          </li>
+          <li>
+            <span class="pl-venue">AAAI 2024</span>
+            <span class="pl-title">Domain Invariant Learning for Gaussian Processes and Bayesian Exploration</span>
+            <span class="pl-authors">Xilong Zhao, <strong>Siyuan Bian</strong>, Yaoyun Zhang, Yuliang Zhang, Qinya Gu, Xinbing Wang, Chenghu Zhou, Nanyang Ye</span>
+          </li>
+          <li>
+            <span class="pl-venue">ICASSP 2022</span>
+            <span class="pl-title">Towards Using Clothes Style Transfer for Scenario-Aware Person Video Generation</span>
+            <span class="pl-authors">Jingning Xu, Benlai Tang, Mingjie Wang, <strong>Siyuan Bian</strong>, Wenyi Guo, Xiang Yin, Zejun Ma</span>
+          </li>
+        </ul>
+      </details>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="container section" id="contact">
+      <h2 class="section-title">Contact</h2>
+      <p class="contact-text">
+        Feel free to reach out about research, collaborations, or questions on any of the work above.
+      </p>
+      <div class="social social-contact">
+        <a class="social-link" href="https://github.com/biansy000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.46-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.28 2.75 1.05a9.36 9.36 0 015 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.4.2 2.44.1 2.7.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.95.68 1.92 0 1.39-.01 2.51-.01 2.85 0 .27.18.6.69.49A10.26 10.26 0 0022 12.25C22 6.58 17.52 2 12 2z"/></svg>
+          <span>github.com/biansy000</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Siyuan Bian. Built with HTML &amp; CSS.</p>
+      <a href="#top" class="to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
